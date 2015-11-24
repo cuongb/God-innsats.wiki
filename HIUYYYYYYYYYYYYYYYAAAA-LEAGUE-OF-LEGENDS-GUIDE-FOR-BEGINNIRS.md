@@ -1,0 +1,2 @@
+1. ******### Getting Started in League of Legends******
+1. ******### A lot goes into a successful battle on the Fields of Justice. In the new player guide, you’ll learn how to control your champion, the structures you’ll encounter on the battlefield and play through the tutorial process. When you’re ready, you’ll enter the fray in your first game of competitive League of Legends.******
